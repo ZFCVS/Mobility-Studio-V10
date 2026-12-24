@@ -1,0 +1,1 @@
+Open index.html for local play. Billboard Manager allows session-only PNG preview and export. For GitHub Pages upload all files and replace the PNG at the path shown in the manager. Reload after deployment. No backend or multiplayer. Placeholder artwork only. V8 route-based physics retained.
